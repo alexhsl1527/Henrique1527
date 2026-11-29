@@ -387,6 +387,19 @@
         "ent10": "",
         "sai10": ""
       }
+    },
+    {
+      "id": "mx2gpl4zbqjpc",
+      "nome": "ALEXLAINE",
+      "setorId": "mr0z6mqwfbikn",
+      "funcao": "",
+      "turno": "JANTA",
+      "horario": {
+        "entP": "17:00",
+        "saiP": "00:00",
+        "ent10": "12:00",
+        "sai10": "00:00"
+      }
     }
   ],
   "escalas": [
@@ -26502,5 +26515,5 @@
       "criadoEm": "2026-11-24T17:35:09.100Z"
     }
   ],
-  "versao": 175
+  "versao": 176
 }
