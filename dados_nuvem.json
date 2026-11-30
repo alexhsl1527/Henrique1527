@@ -25794,17 +25794,17 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
+              "turno": "Fecham",
+              "jornada": "continua",
+              "entrada": "13:00",
               "saida": "00:00"
             },
             "27": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
-              "saida": "00:00"
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "10:00",
+              "saida": "22:00"
             },
             "28": {
               "status": "folga",
@@ -26237,28 +26237,28 @@
             },
             "25": {
               "status": "trabalho",
-              "turno": "Almoço",
+              "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
               "saida": "00:00"
             },
             "26": {
               "status": "trabalho",
-              "turno": "Almoço",
-              "jornada": "padrao",
-              "entrada": "17:00",
+              "turno": "Fecham",
+              "jornada": "continua",
+              "entrada": "13:00",
               "saida": "00:00"
             },
             "27": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
-              "saida": "00:00"
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "11:00",
+              "saida": "23:00"
             },
             "28": {
               "status": "trabalho",
-              "turno": "Almoço",
+              "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
               "saida": "00:00"
@@ -26274,8 +26274,8 @@
               "status": "trabalho",
               "turno": "Almoço",
               "jornada": "padrao",
-              "entrada": "17:00",
-              "saida": "00:00"
+              "entrada": "10:00",
+              "saida": "17:00"
             },
             "31": {
               "status": "trabalho",
@@ -26462,42 +26462,42 @@
             },
             "25": {
               "status": "trabalho",
-              "turno": "JANTA",
-              "jornada": "padrao",
+              "turno": "Janta",
+              "jornada": "continua",
               "entrada": "17:00",
               "saida": "00:00"
             },
             "26": {
               "status": "trabalho",
-              "turno": "JANTA",
-              "jornada": "padrao",
-              "entrada": "17:00",
-              "saida": "00:00"
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "11:00",
+              "saida": "23:00"
             },
             "27": {
               "status": "trabalho",
-              "turno": "JANTA",
-              "jornada": "padrao",
-              "entrada": "",
-              "saida": ""
+              "turno": "Fecham",
+              "jornada": "continua",
+              "entrada": "13:00",
+              "saida": "00:00"
             },
             "28": {
               "status": "trabalho",
-              "turno": "JANTA",
+              "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
               "saida": "00:00"
             },
             "29": {
               "status": "trabalho",
-              "turno": "JANTA",
+              "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
               "saida": "00:00"
             },
             "30": {
               "status": "trabalho",
-              "turno": "JANTA",
+              "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
               "saida": "00:00"
@@ -26515,5 +26515,5 @@
       "criadoEm": "2026-11-24T17:35:09.100Z"
     }
   ],
-  "versao": 179
+  "versao": 180
 }
