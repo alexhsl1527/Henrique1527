@@ -26294,14 +26294,14 @@
           "dias": {
             "1": {
               "status": "trabalho",
-              "turno": "JANTA",
+              "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
               "saida": "00:00"
             },
             "2": {
               "status": "trabalho",
-              "turno": "JANTA",
+              "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
               "saida": "00:00"
@@ -26315,7 +26315,7 @@
             },
             "4": {
               "status": "trabalho",
-              "turno": "JANTA",
+              "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
               "saida": "00:00"
@@ -26336,21 +26336,21 @@
             },
             "7": {
               "status": "trabalho",
-              "turno": "JANTA",
+              "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
               "saida": "00:00"
             },
             "8": {
               "status": "trabalho",
-              "turno": "JANTA",
+              "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
               "saida": "00:00"
             },
             "9": {
               "status": "trabalho",
-              "turno": "JANTA",
+              "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
               "saida": "00:00"
@@ -26515,5 +26515,5 @@
       "criadoEm": "2026-11-24T17:35:09.100Z"
     }
   ],
-  "versao": 181
+  "versao": 182
 }
