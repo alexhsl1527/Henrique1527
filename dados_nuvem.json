@@ -268,10 +268,11 @@
     },
     {
       "id": "ms90guxutetqi",
-      "nome": "RYANGLEY",
+      "nome": "Ryangley",
       "setorId": "mr0z69ba4im2d",
       "turno": "Janta",
-      "horario": null
+      "horario": null,
+      "funcao": ""
     },
     {
       "id": "ms9gesmpipvkb",
@@ -26528,5 +26529,5 @@
       "criadoEm": "2026-11-24T17:35:09.100Z"
     }
   ],
-  "versao": 186
+  "versao": 187
 }
