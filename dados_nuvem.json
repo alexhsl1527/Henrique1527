@@ -400,6 +400,19 @@
         "ent10": "12:00",
         "sai10": "00:00"
       }
+    },
+    {
+      "id": "mx3f8pp0ciwtp",
+      "nome": "Cleyton",
+      "setorId": "mr0z69ba4im2d",
+      "funcao": "",
+      "turno": "JANTA",
+      "horario": {
+        "entP": "17:00",
+        "saiP": "00:00",
+        "ent10": "12:00",
+        "sai10": "00:00"
+      }
     }
   ],
   "escalas": [
@@ -26515,5 +26528,5 @@
       "criadoEm": "2026-11-24T17:35:09.100Z"
     }
   ],
-  "versao": 185
+  "versao": 186
 }
