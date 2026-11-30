@@ -25696,17 +25696,17 @@
             },
             "12": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
+              "turno": "Fecham",
+              "jornada": "continua",
+              "entrada": "13:00",
               "saida": "00:00"
             },
             "13": {
-              "status": "folga",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
-              "saida": "00:00"
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "10:00",
+              "saida": "22:00"
             },
             "14": {
               "status": "folga",
@@ -25751,7 +25751,7 @@
               "saida": "00:00"
             },
             "20": {
-              "status": "folga",
+              "status": "folga_dom",
               "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
@@ -25927,11 +25927,11 @@
               "saida": "22:00"
             },
             "13": {
-              "status": "folga",
-              "turno": "almoço",
-              "jornada": "padrao",
-              "entrada": "10:00",
-              "saida": "22:00"
+              "status": "trabalho",
+              "turno": "Fecham",
+              "jornada": "continua",
+              "entrada": "13:00",
+              "saida": "00:00"
             },
             "14": {
               "status": "trabalho",
@@ -26025,7 +26025,7 @@
               "saida": "22:00"
             },
             "27": {
-              "status": "trabalho",
+              "status": "folga_dom",
               "turno": "Janta",
               "jornada": "padrao",
               "entrada": "10:00",
@@ -26103,7 +26103,7 @@
               "saida": "22:00"
             },
             "6": {
-              "status": "trabalho",
+              "status": "folga_dom",
               "turno": "Fecham ",
               "jornada": "padrao",
               "entrada": "13:00",
@@ -26152,11 +26152,11 @@
               "saida": "00:00"
             },
             "13": {
-              "status": "folga",
+              "status": "trabalho",
               "turno": "Almoço",
-              "jornada": "padrao",
-              "entrada": "",
-              "saida": ""
+              "jornada": "continua",
+              "entrada": "11:00",
+              "saida": "23:00"
             },
             "14": {
               "status": "trabalho",
@@ -26377,7 +26377,7 @@
               "saida": "23:00"
             },
             "13": {
-              "status": "trabalho",
+              "status": "folga_dom",
               "turno": "Fecham",
               "jornada": "continua",
               "entrada": "13:00",
@@ -26515,5 +26515,5 @@
       "criadoEm": "2026-11-24T17:35:09.100Z"
     }
   ],
-  "versao": 177
+  "versao": 178
 }
