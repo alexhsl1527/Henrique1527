@@ -26947,10 +26947,10 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
-              "saida": "00:00"
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "10:00",
+              "saida": "22:00"
             },
             "27": {
               "status": "trabalho",
@@ -27172,17 +27172,17 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "12:00",
               "saida": "00:00"
             },
             "27": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
-              "saida": "00:00"
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "10:00",
+              "saida": "22:00"
             },
             "28": {
               "status": "folga",
@@ -27397,17 +27397,17 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
+              "turno": "Fecham",
+              "jornada": "continua",
               "entrada": "17:00",
               "saida": "00:00"
             },
             "27": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
-              "saida": "00:00"
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "10:00",
+              "saida": "22:00"
             },
             "28": {
               "status": "trabalho",
@@ -27622,9 +27622,9 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "12:00",
               "saida": "00:00"
             },
             "27": {
@@ -27847,8 +27847,8 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
+              "turno": "Fecham",
+              "jornada": "continua",
               "entrada": "17:00",
               "saida": "00:00"
             },
@@ -28072,8 +28072,8 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
+              "turno": "Fecham",
+              "jornada": "continua",
               "entrada": "17:00",
               "saida": "00:00"
             },
@@ -28297,9 +28297,9 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "12:00",
               "saida": "00:00"
             },
             "27": {
@@ -28522,10 +28522,10 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
-              "saida": "00:00"
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "10:00",
+              "saida": "22:00"
             },
             "27": {
               "status": "folga_dom",
@@ -28568,5 +28568,5 @@
       "criadoEm": "2026-11-30T15:43:50.838Z"
     }
   ],
-  "versao": 201
+  "versao": 202
 }
