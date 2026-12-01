@@ -27827,9 +27827,9 @@
             "23": {
               "status": "trabalho",
               "turno": "Janta",
-              "jornada": "continua",
-              "entrada": "15:00",
-              "saida": "03:00"
+              "jornada": "padrao",
+              "entrada": "17:00",
+              "saida": "00:00"
             },
             "24": {
               "status": "folga",
@@ -28568,5 +28568,5 @@
       "criadoEm": "2026-11-30T15:43:50.838Z"
     }
   ],
-  "versao": 200
+  "versao": 201
 }
