@@ -26856,9 +26856,9 @@
             },
             "13": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "12:00",
               "saida": "00:00"
             },
             "14": {
@@ -27306,9 +27306,9 @@
             },
             "13": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "12:00",
               "saida": "00:00"
             },
             "14": {
@@ -27975,16 +27975,16 @@
             "12": {
               "status": "trabalho",
               "turno": "Almoço",
-              "jornada": "padrao",
-              "entrada": "10:00",
-              "saida": "17:00"
+              "jornada": "continua",
+              "entrada": "12:00",
+              "saida": "00:00"
             },
             "13": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
-              "saida": "00:00"
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "10:00",
+              "saida": "22:00"
             },
             "14": {
               "status": "trabalho",
@@ -28206,10 +28206,10 @@
             },
             "13": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "17:00",
-              "saida": "00:00"
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "10:00",
+              "saida": "22:00"
             },
             "14": {
               "status": "trabalho",
@@ -28568,5 +28568,5 @@
       "criadoEm": "2026-11-30T15:43:50.838Z"
     }
   ],
-  "versao": 198
+  "versao": 199
 }
