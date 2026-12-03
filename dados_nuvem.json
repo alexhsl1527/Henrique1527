@@ -26939,7 +26939,7 @@
               "saida": "00:00"
             },
             "25": {
-              "status": "trabalho",
+              "status": "folga",
               "turno": "Almoço",
               "jornada": "padrao",
               "entrada": "10:00",
@@ -27164,7 +27164,7 @@
               "saida": "00:00"
             },
             "25": {
-              "status": "trabalho",
+              "status": "folga",
               "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
@@ -27389,7 +27389,7 @@
               "saida": "03:00"
             },
             "25": {
-              "status": "trabalho",
+              "status": "folga",
               "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
@@ -27614,7 +27614,7 @@
               "saida": "00:00"
             },
             "25": {
-              "status": "trabalho",
+              "status": "folga",
               "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
@@ -27839,7 +27839,7 @@
               "saida": "00:00"
             },
             "25": {
-              "status": "trabalho",
+              "status": "folga",
               "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
@@ -28064,7 +28064,7 @@
               "saida": "00:00"
             },
             "25": {
-              "status": "trabalho",
+              "status": "folga",
               "turno": "Almoço",
               "jornada": "padrao",
               "entrada": "10:00",
@@ -28289,7 +28289,7 @@
               "saida": "00:00"
             },
             "25": {
-              "status": "trabalho",
+              "status": "folga",
               "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
@@ -28514,7 +28514,7 @@
               "saida": "00:00"
             },
             "25": {
-              "status": "trabalho",
+              "status": "folga",
               "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
@@ -30840,5 +30840,5 @@
       "criadoEm": "2026-12-02T20:46:53.346Z"
     }
   ],
-  "versao": 217
+  "versao": 218
 }
