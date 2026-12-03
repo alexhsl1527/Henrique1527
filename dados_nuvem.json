@@ -29522,14 +29522,14 @@
             },
             "5": {
               "status": "trabalho",
-              "turno": "Janta",
+              "turno": "Almoço",
               "jornada": "continua",
               "entrada": "09:00",
               "saida": "21:00"
             },
             "6": {
               "status": "trabalho",
-              "turno": "Janta",
+              "turno": "Almoço",
               "jornada": "continua",
               "entrada": "09:00",
               "saida": "21:00"
@@ -30840,5 +30840,5 @@
       "criadoEm": "2026-12-02T20:46:53.346Z"
     }
   ],
-  "versao": 215
+  "versao": 216
 }
