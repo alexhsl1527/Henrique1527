@@ -29894,17 +29894,17 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "16:00",
-              "saida": "23:30"
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "12:00",
+              "saida": "00:00"
             },
             "27": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "16:00",
-              "saida": "23:30"
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "12:00",
+              "saida": "00:00"
             },
             "28": {
               "status": "trabalho",
@@ -30119,10 +30119,10 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Janta",
-              "jornada": "padrao",
-              "entrada": "16:00",
-              "saida": "23:30"
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "12:00",
+              "saida": "00:00"
             },
             "27": {
               "status": "folga_dom",
@@ -30840,5 +30840,5 @@
       "criadoEm": "2026-12-02T20:46:53.346Z"
     }
   ],
-  "versao": 214
+  "versao": 215
 }
