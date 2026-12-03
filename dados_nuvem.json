@@ -26019,7 +26019,7 @@
               "saida": "00:00"
             },
             "25": {
-              "status": "trabalho",
+              "status": "folga",
               "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
@@ -26244,7 +26244,7 @@
               "saida": "22:00"
             },
             "25": {
-              "status": "trabalho",
+              "status": "folga",
               "turno": "almoço",
               "jornada": "padrao",
               "entrada": "10:00",
@@ -26469,7 +26469,7 @@
               "saida": "00:00"
             },
             "25": {
-              "status": "trabalho",
+              "status": "folga",
               "turno": "Janta",
               "jornada": "padrao",
               "entrada": "17:00",
@@ -26694,7 +26694,7 @@
               "saida": "00:00"
             },
             "25": {
-              "status": "trabalho",
+              "status": "folga",
               "turno": "Janta",
               "jornada": "continua",
               "entrada": "17:00",
@@ -30840,5 +30840,5 @@
       "criadoEm": "2026-12-02T20:46:53.346Z"
     }
   ],
-  "versao": 218
+  "versao": 219
 }
