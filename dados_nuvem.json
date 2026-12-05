@@ -414,6 +414,14 @@
         "ent10": "12:00",
         "sai10": "00:00"
       }
+    },
+    {
+      "id": "mxatmcney6sm7",
+      "nome": "DANUBIA",
+      "setorId": "mr0z6fr335s2n",
+      "funcao": "",
+      "turno": "Almoço",
+      "horario": null
     }
   ],
   "escalas": [
@@ -30840,5 +30848,5 @@
       "criadoEm": "2026-12-02T20:46:53.346Z"
     }
   ],
-  "versao": 220
+  "versao": 221
 }
