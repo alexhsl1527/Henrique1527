@@ -26904,9 +26904,9 @@
             },
             "19": {
               "status": "trabalho",
-              "turno": "Fecham",
+              "turno": "Almoço",
               "jornada": "continua",
-              "entrada": "17:00",
+              "entrada": "12:00",
               "saida": "00:00"
             },
             "20": {
@@ -26953,10 +26953,10 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Almoço",
-              "jornada": "continua",
-              "entrada": "10:00",
-              "saida": "22:00"
+              "turno": "Fecham",
+              "jornada": "padrao",
+              "entrada": "17:00",
+              "saida": "00:00"
             },
             "27": {
               "status": "trabalho",
@@ -27135,7 +27135,7 @@
               "saida": "00:00"
             },
             "20": {
-              "status": "trabalho",
+              "status": "folga_dom",
               "turno": "Almoço",
               "jornada": "continua",
               "entrada": "10:00",
@@ -27178,9 +27178,9 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Fecham",
+              "turno": "Almoço",
               "jornada": "continua",
-              "entrada": "17:00",
+              "entrada": "12:00",
               "saida": "00:00"
             },
             "27": {
@@ -27628,10 +27628,10 @@
             },
             "26": {
               "status": "trabalho",
-              "turno": "Fecham",
+              "turno": "Almoço",
               "jornada": "continua",
-              "entrada": "17:00",
-              "saida": "00:00"
+              "entrada": "10:00",
+              "saida": "22:00"
             },
             "27": {
               "status": "folga_dom",
@@ -27663,10 +27663,10 @@
             },
             "31": {
               "status": "trabalho",
-              "turno": "Almoço",
+              "turno": "Janta",
               "jornada": "padrao",
-              "entrada": "10:00",
-              "saida": "17:00"
+              "entrada": "17:00",
+              "saida": "00:00"
             }
           }
         },
@@ -27874,10 +27874,10 @@
             },
             "29": {
               "status": "trabalho",
-              "turno": "Almoço",
+              "turno": "Janta",
               "jornada": "padrao",
-              "entrada": "10:00",
-              "saida": "17:00"
+              "entrada": "17:00",
+              "saida": "00:00"
             },
             "30": {
               "status": "folga",
@@ -30396,5 +30396,5 @@
       "criadoEm": "2026-12-02T20:46:53.346Z"
     }
   ],
-  "versao": 223
+  "versao": 224
 }
