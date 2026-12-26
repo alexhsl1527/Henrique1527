@@ -422,6 +422,26 @@
       "funcao": "",
       "turno": "Almoço",
       "horario": null
+    },
+    {
+      "id": "my508qx87n9eh",
+      "nome": "Bruno Ferreira da Silva",
+      "setorId": "mr0z69ba4im2d",
+      "funcao": "",
+      "turno": "Janta",
+      "horario": null,
+      "domRegra": "atual",
+      "jornadaDias": [
+        "padrao",
+        "padrao",
+        "padrao",
+        "padrao",
+        "padrao",
+        "continua",
+        "continua"
+      ],
+      "intervaloP": 60,
+      "intervalo10": 120
     }
   ],
   "escalas": [
@@ -30396,5 +30416,5 @@
       "criadoEm": "2026-12-02T20:46:53.346Z"
     }
   ],
-  "versao": 224
+  "versao": 225
 }
