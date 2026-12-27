@@ -30922,7 +30922,7 @@
               "turno": "Almoço",
               "jornada": "continua",
               "entrada": "10:00",
-              "saida": "21:00",
+              "saida": "22:00",
               "intervalo": 60
             },
             "31": {
@@ -31963,5 +31963,5 @@
       "criadoEm": "2026-12-26T22:53:13.509Z"
     }
   ],
-  "versao": 234
+  "versao": 235
 }
