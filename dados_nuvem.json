@@ -31183,10 +31183,10 @@
             },
             "31": {
               "status": "trabalho",
-              "turno": "Janta",
+              "turno": "Almoço",
               "jornada": "continua",
-              "entrada": "15:00",
-              "saida": "03:00",
+              "entrada": "12:00",
+              "saida": "00:00",
               "intervalo": 120
             }
           }
@@ -31963,5 +31963,5 @@
       "criadoEm": "2026-12-26T22:53:13.509Z"
     }
   ],
-  "versao": 233
+  "versao": 234
 }
