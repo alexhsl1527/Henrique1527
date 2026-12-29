@@ -477,6 +477,27 @@
       ],
       "intervaloP": 30,
       "intervalo10": 120
+    },
+    {
+      "id": "my87wl8xeo4c0",
+      "nome": "ADRIEL",
+      "setorId": "mr0z6mqwfbikn",
+      "funcao": "",
+      "turno": "Almoço",
+      "horario": null,
+      "domRegra": "alternado",
+      "domRef": "2027-01-03",
+      "jornadaDias": [
+        "padrao",
+        "padrao",
+        "padrao",
+        "padrao",
+        "padrao",
+        "continua",
+        "continua"
+      ],
+      "intervaloP": 30,
+      "intervalo10": 120
     }
   ],
   "escalas": [
@@ -33045,5 +33066,5 @@
       "criadoEm": "2026-12-29T04:35:00.549Z"
     }
   ],
-  "versao": 238
+  "versao": 239
 }
