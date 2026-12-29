@@ -435,6 +435,27 @@
       ],
       "intervaloP": 60,
       "intervalo10": 120
+    },
+    {
+      "id": "my87msnehm8kh",
+      "nome": "NÍVIA",
+      "setorId": "mr0z6fr335s2n",
+      "funcao": "",
+      "turno": "Almoço",
+      "horario": null,
+      "domRegra": "alternado",
+      "domRef": "2027-01-03",
+      "jornadaDias": [
+        "padrao",
+        "padrao",
+        "padrao",
+        "padrao",
+        "padrao",
+        "continua",
+        "continua"
+      ],
+      "intervaloP": 30,
+      "intervalo10": 120
     }
   ],
   "escalas": [
@@ -31963,5 +31984,5 @@
       "criadoEm": "2026-12-26T22:53:13.509Z"
     }
   ],
-  "versao": 235
+  "versao": 236
 }
