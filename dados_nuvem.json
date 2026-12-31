@@ -498,6 +498,27 @@
       ],
       "intervaloP": 30,
       "intervalo10": 120
+    },
+    {
+      "id": "mybn9ehupm60u",
+      "nome": "LUSLAINE",
+      "setorId": "mr0z5hu9b4rcl",
+      "funcao": "Ajudante de cozinha",
+      "turno": "Almoço",
+      "horario": null,
+      "domRegra": "alternado",
+      "domRef": "2027-01-03",
+      "jornadaDias": [
+        "padrao",
+        "padrao",
+        "padrao",
+        "padrao",
+        "padrao",
+        "continua",
+        "continua"
+      ],
+      "intervaloP": 30,
+      "intervalo10": 120
     }
   ],
   "escalas": [
@@ -34106,5 +34127,5 @@
       "criadoEm": "2026-12-29T21:48:20.272Z"
     }
   ],
-  "versao": 242
+  "versao": 243
 }
