@@ -34125,7 +34125,2846 @@
         }
       },
       "criadoEm": "2026-12-29T21:48:20.272Z"
+    },
+    {
+      "id": "mybnm9fp6fqxq",
+      "setorId": "mr0z5hu9b4rcl",
+      "setorNome": "Cozinha",
+      "ano": 2027,
+      "mes": 0,
+      "ordem": [
+        "mr9dxa2z1hgu5",
+        "mr9dy75lkqhvq",
+        "mybn9ehupm60u",
+        "ms9gesmpipvkb",
+        "mr9lra8ra8fb9",
+        "msqsjs33o01ad",
+        "mr9dwl26px0lf",
+        "ms9gkkzyfmrru",
+        "mr9dwzux0ldv9",
+        "mr9dwcg5y014h",
+        "mr9dwt14x2jz3"
+      ],
+      "dados": {
+        "mr9dwcg5y014h": {
+          "funcId": "mr9dwcg5y014h",
+          "nome": "RONIVALDO",
+          "funcao": "Cozinheiro",
+          "turnoPredominante": "Janta",
+          "dias": {
+            "1": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "2": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "3": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "4": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "5": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "6": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "7": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "8": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "9": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "10": {
+              "status": "folga_dom",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "11": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "12": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "13": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "14": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "15": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "16": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "17": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "18": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "19": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "20": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "21": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "22": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "23": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "24": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "25": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "26": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "27": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "28": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "29": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "30": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "31": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            }
+          }
+        },
+        "mr9dwl26px0lf": {
+          "funcId": "mr9dwl26px0lf",
+          "nome": "RYAN",
+          "funcao": "Churrasqueiro",
+          "turnoPredominante": "Janta",
+          "dias": {
+            "1": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "2": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "3": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "4": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "5": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "6": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "7": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "8": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "9": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "10": {
+              "status": "folga_dom",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "11": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "12": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "13": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "14": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "15": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "16": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "17": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "18": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "19": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "20": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "21": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "22": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "23": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "24": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "25": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "26": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "27": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "28": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "29": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "30": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "31": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            }
+          }
+        },
+        "mr9dwt14x2jz3": {
+          "funcId": "mr9dwt14x2jz3",
+          "nome": "SANDRA",
+          "funcao": "Cozinheiro",
+          "turnoPredominante": "Amoço",
+          "dias": {
+            "1": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "2": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "3": {
+              "status": "folga_dom",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "4": {
+              "status": "folga",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "5": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "6": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "7": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "8": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "9": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "10": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "11": {
+              "status": "folga",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "12": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "13": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "14": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "15": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "16": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "17": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "18": {
+              "status": "folga",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "19": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "20": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "21": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "22": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "23": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "24": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "25": {
+              "status": "folga",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "26": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "27": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "28": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "29": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "30": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "31": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            }
+          }
+        },
+        "mr9dwzux0ldv9": {
+          "funcId": "mr9dwzux0ldv9",
+          "nome": "MOAB",
+          "funcao": "Cozinheiro",
+          "turnoPredominante": "Amoço",
+          "dias": {
+            "1": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "2": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "3": {
+              "status": "folga_dom",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "4": {
+              "status": "folga",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "5": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "6": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "7": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "8": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "9": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "10": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "11": {
+              "status": "folga",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "12": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "13": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "14": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "15": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "16": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "17": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "18": {
+              "status": "folga",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "19": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "20": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "21": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "22": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "23": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "24": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "25": {
+              "status": "folga",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "26": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "27": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "28": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "29": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "padrao",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 30
+            },
+            "30": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            },
+            "31": {
+              "status": "trabalho",
+              "turno": "Amoço",
+              "jornada": "continua",
+              "entrada": "",
+              "saida": "",
+              "intervalo": 120
+            }
+          }
+        },
+        "mr9dxa2z1hgu5": {
+          "funcId": "mr9dxa2z1hgu5",
+          "nome": "CRISTIANE",
+          "funcao": "Ajudante de Cozinha",
+          "turnoPredominante": "Almoço",
+          "dias": {
+            "1": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "2": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "09:00",
+              "saida": "21:00",
+              "intervalo": 120
+            },
+            "3": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "09:00",
+              "saida": "21:00",
+              "intervalo": 120
+            },
+            "4": {
+              "status": "folga",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "5": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "6": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "7": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "8": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "9": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "09:00",
+              "saida": "21:00",
+              "intervalo": 120
+            },
+            "10": {
+              "status": "folga_dom",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "09:00",
+              "saida": "21:00",
+              "intervalo": 120
+            },
+            "11": {
+              "status": "folga",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "12": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "13": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "14": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "15": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "16": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "09:00",
+              "saida": "21:00",
+              "intervalo": 120
+            },
+            "17": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "09:00",
+              "saida": "21:00",
+              "intervalo": 120
+            },
+            "18": {
+              "status": "folga",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "19": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "20": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "21": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "22": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "23": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "09:00",
+              "saida": "21:00",
+              "intervalo": 120
+            },
+            "24": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "09:00",
+              "saida": "21:00",
+              "intervalo": 120
+            },
+            "25": {
+              "status": "folga",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "26": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "27": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "28": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "29": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "padrao",
+              "entrada": "09:00",
+              "saida": "16:00",
+              "intervalo": 30
+            },
+            "30": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "09:00",
+              "saida": "21:00",
+              "intervalo": 120
+            },
+            "31": {
+              "status": "trabalho",
+              "turno": "Almoço",
+              "jornada": "continua",
+              "entrada": "09:00",
+              "saida": "21:00",
+              "intervalo": 120
+            }
+          }
+        },
+        "mr9dy75lkqhvq": {
+          "funcId": "mr9dy75lkqhvq",
+          "nome": "LOURDES",
+          "funcao": "Ajudante de Cozinha",
+          "turnoPredominante": "Janta",
+          "dias": {
+            "1": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "2": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "3": {
+              "status": "folga_dom",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "4": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "5": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "6": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "7": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "8": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "9": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "10": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "11": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "12": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "13": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "14": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "15": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "16": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "17": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "18": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "19": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "20": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "21": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "22": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "23": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "24": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "25": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "26": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "27": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "28": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "29": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "30": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "31": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            }
+          }
+        },
+        "mr9lra8ra8fb9": {
+          "funcId": "mr9lra8ra8fb9",
+          "nome": "SUELY",
+          "funcao": "Ajudante de Cozinha",
+          "turnoPredominante": "Janta",
+          "dias": {
+            "1": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "2": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "3": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "4": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "5": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "6": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "7": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "8": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "9": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "10": {
+              "status": "folga_dom",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "11": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "12": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "13": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "14": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "15": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "16": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "17": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "18": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "19": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "20": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "21": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "22": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "23": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "24": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "25": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "26": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "27": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "28": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "29": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "30": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "31": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            }
+          }
+        },
+        "ms9gesmpipvkb": {
+          "funcId": "ms9gesmpipvkb",
+          "nome": "Maria Joana",
+          "funcao": "Ajudante de Cozinha",
+          "turnoPredominante": "Janta",
+          "dias": {
+            "1": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "2": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "3": {
+              "status": "folga_dom",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "4": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "5": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "6": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "7": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "8": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "9": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "10": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "11": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "12": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "13": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "14": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "15": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "16": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "17": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "18": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "19": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "20": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "21": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "22": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "23": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "24": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "25": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "26": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "27": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "28": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "29": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "30": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "31": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            }
+          }
+        },
+        "ms9gkkzyfmrru": {
+          "funcId": "ms9gkkzyfmrru",
+          "nome": "Mirian",
+          "funcao": "Cozinheiro",
+          "turnoPredominante": "Janta",
+          "dias": {
+            "1": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "2": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "3": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "4": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "5": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "6": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "7": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "8": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "9": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "10": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "11": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "12": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "13": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "14": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "15": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "16": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "17": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "18": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "19": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "20": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "21": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "22": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "23": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "24": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "25": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "26": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "27": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "28": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "29": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "30": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "31": {
+              "status": "folga_dom",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            }
+          }
+        },
+        "msqsjs33o01ad": {
+          "funcId": "msqsjs33o01ad",
+          "nome": "Paulo Garcia",
+          "funcao": "Churrasqueiro",
+          "turnoPredominante": "Janta",
+          "dias": {
+            "1": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "2": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "3": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "4": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "5": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "6": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "7": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "8": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "9": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "10": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "11": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "12": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "13": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "14": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "15": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "16": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "17": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "18": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "19": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "20": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "21": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "22": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "23": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "24": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "25": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "26": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "27": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "28": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "29": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:30",
+              "intervalo": 10
+            },
+            "30": {
+              "status": "trabalho",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "31": {
+              "status": "folga",
+              "turno": "Janta",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            }
+          }
+        },
+        "mybn9ehupm60u": {
+          "funcId": "mybn9ehupm60u",
+          "nome": "LUSLAINE",
+          "funcao": "Ajudante de cozinha",
+          "turnoPredominante": "Almoço",
+          "dias": {
+            "1": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "2": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "3": {
+              "status": "folga_dom",
+              "turno": "JANTA",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "4": {
+              "status": "folga",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "5": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "6": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "7": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "8": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "9": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "10": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "11": {
+              "status": "folga",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "12": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "13": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "14": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "15": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "16": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "17": {
+              "status": "folga_dom",
+              "turno": "JANTA",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "18": {
+              "status": "folga",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "19": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "20": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "21": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "22": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "23": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "24": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "25": {
+              "status": "folga",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "26": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "27": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "28": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "29": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "padrao",
+              "entrada": "16:00",
+              "saida": "23:50",
+              "intervalo": 30
+            },
+            "30": {
+              "status": "trabalho",
+              "turno": "JANTA",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            },
+            "31": {
+              "status": "folga_dom",
+              "turno": "JANTA",
+              "jornada": "continua",
+              "entrada": "15:00",
+              "saida": "03:00",
+              "intervalo": 120
+            }
+          }
+        }
+      },
+      "criadoEm": "2026-12-31T14:23:27.301Z"
     }
   ],
-  "versao": 243
+  "versao": 244
 }
